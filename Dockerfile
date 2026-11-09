@@ -1,8 +1,9 @@
-FROM node:alpine
+FROM node:24-alpine
 RUN npm install -g serve
-WORKDIR '/app'
-ADD . .
-RUN yarn install
-RUN yarn build
+WORKDIR /app
+COPY package.json package-lock.json ./
+RUN npm ci
+COPY . .
+RUN npm run build
 EXPOSE 3000
 CMD ["serve", "-s", "build"]
