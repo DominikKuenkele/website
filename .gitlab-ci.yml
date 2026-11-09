@@ -9,7 +9,7 @@ stages: [build, publish]
     - export VERSION="$(echo "${CI_PIPELINE_CREATED_AT%%T*}" | tr - .)-$CI_PIPELINE_IID"
 
 .docker:
-  image: docker:29.8.1-cli
+  image: docker:29.9.3-cli
 
 build:
   extends: [.delivery, .docker]
