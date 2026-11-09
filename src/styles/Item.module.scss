@@ -1,3 +1,4 @@
+@use 'sass:color';
 @use './shared.scss';
 @use './Section.module.scss';
 
@@ -57,7 +58,7 @@ $dot: 11px;
     &:after {
         box-shadow: 0 0 0 $dotborder shared.$color-primary;
         left: (shared.$spacing-horizontal + Section.$line + ($dot * 0.35)) * -1;
-        background: lighten(shared.$background, 5%);
+        background: color.adjust(shared.$background, $lightness: 5%);
         border-radius: 50%;
         height: $dot;
         width: $dot;
