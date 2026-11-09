@@ -1,7 +1,8 @@
+import type { ReactElement } from 'react';
 import styles from '../styles/Preview.module.scss';
 
 interface PreviewProps {
-    content: () => JSX.Element
+    content: () => ReactElement
 }
 
 function Preview(props: PreviewProps) {

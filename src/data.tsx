@@ -1,3 +1,4 @@
+import type { ReactElement } from 'react';
 import image from './images/dominik.jpg';
 
 export const homePreview = <div>
@@ -14,7 +15,7 @@ export interface ItemMeta {
 
 export interface Item {
     itemMeta: ItemMeta,
-    itemPreview: JSX.Element
+    itemPreview: ReactElement
 }
 
 export const projects: Array<Item> = [
