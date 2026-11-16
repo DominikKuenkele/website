@@ -9,7 +9,7 @@ stages: [build, publish]
     - export VERSION="$(echo "${CI_PIPELINE_CREATED_AT%%T*}" | tr - .)-$CI_PIPELINE_IID"
 
 .docker:
-  image: docker:29.9.3-cli@sha256:2357639ad1ea7d0194134bf3292622fd4e562483966ed674e5d7c945b5f3b28d
+  image: docker:29.9.3-cli@sha256:5a7af0dcb0e46c803efe9b45371dd21cb500e5b4453250394ac6f06d49b6e6f1
 
 build:
   extends: [.delivery, .docker]
@@ -29,7 +29,7 @@ check:
 deliver:
   extends: .delivery
   stage: publish
-  image: alpine:3.24
+  image: alpine:3.24@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf
   variables:
     GIT_DEPTH: 0
   script:
