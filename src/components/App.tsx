@@ -3,7 +3,7 @@ import Obfuscate from 'react-obfuscate';
 import { career, education, homePreview, projects } from "../data";
 import github_logo from '../images/github_logo.png';
 import linkedin_logo from '../images/linkedin_logo.png';
-import '../styles/App.scss';
+import '../styles/App.css';
 import './Header';
 import Header from './Header';
 import Main from './Main';

@@ -1,4 +1,4 @@
-import styles from '../styles/Item.module.scss';
+import styles from '../styles/Item.module.css';
 import { HoveredSection, PreviewElement, Sections } from './App';
 
 interface ItemProps {
