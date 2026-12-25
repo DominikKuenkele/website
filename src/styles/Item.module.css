@@ -1,18 +1,13 @@
-@use 'sass:color';
-@use './shared.scss';
-@use './Section.module.scss';
-
-$date: 140px;
-$dotborder: 4px;
-$dot: 11px;
-
 .item {
-    padding-bottom: (shared.$spacing-vertical * 0.5);
+    --date: 140px;
+    --dot: 11px;
+
+    padding-bottom: calc(var(--spacing-vertical) * 0.5);
     margin: 0;
     position: relative;
     cursor: pointer;
 
-    @media only screen and (min-width: shared.$tablet-size) {
+    @media only screen and (min-width: 1100px) {
         &:hover {
             font-weight: 600;
             font-size: 1.4rem;
@@ -45,23 +40,23 @@ $dot: 11px;
     }
 
     &:before {
-        left: ($date + shared.$spacing-horizontal * 2 + Section.$line + ($dot * 0.35)+55) * -1;
+        left: calc(-1 * (var(--date) + var(--spacing-horizontal) * 2 + var(--timeline-line) + var(--dot) * 0.35 + 55px));
         content: attr(data-date);
         text-align: right;
         font-weight: 100;
         font-size: 1.4rem;
         min-width: 200px;
-        font-family: shared.$font-title;
+        font-family: var(--font-title);
         white-space: pre-wrap;
     }
 
     &:after {
-        box-shadow: 0 0 0 $dotborder shared.$color-primary;
-        left: (shared.$spacing-horizontal + Section.$line + ($dot * 0.35)) * -1;
-        background: color.adjust(shared.$background, $lightness: 5%);
+        box-shadow: 0 0 0 4px var(--color-primary);
+        left: calc(-1 * (var(--spacing-horizontal) + var(--timeline-line) + var(--dot) * 0.35));
+        background: #ffffff;
         border-radius: 50%;
-        height: $dot;
-        width: $dot;
+        height: var(--dot);
+        width: var(--dot);
         content: "";
         top: 0.5rem;
     }

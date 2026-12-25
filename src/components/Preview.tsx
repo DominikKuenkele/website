@@ -1,5 +1,5 @@
 import type { ReactElement } from 'react';
-import styles from '../styles/Preview.module.scss';
+import styles from '../styles/Preview.module.css';
 
 interface PreviewProps {
     content: () => ReactElement

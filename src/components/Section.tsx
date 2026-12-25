@@ -1,5 +1,5 @@
 import { ItemMeta } from "../data";
-import styles from '../styles/Section.module.scss';
+import styles from '../styles/Section.module.css';
 import { HoveredSection, PreviewElement, Sections } from './App';
 import Item from "./Item";
 
